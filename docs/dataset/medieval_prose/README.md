@@ -1,3 +1,12 @@
+<!-- GitHub banner -->
+<br>
+
+<p align="center">
+  <img src="docs/img/banner2.png" width="85%" />
+</p>
+
+<br>
+
 # Medieval Prose Corpus
 
 **Quality over scale: this corpus captures rich semantic variation in challenging multilingual settings.**

@@ -1,3 +1,8 @@
+<!-- GitHub banner -->
+<p align="center">
+  <img src="../../img/scriptures_banner.png" alt="Parallelium – Aligned Scriptures Corpus banner" width="100%">
+</p>
+
 # An aligned scriptures dataset
 
 ## Overview

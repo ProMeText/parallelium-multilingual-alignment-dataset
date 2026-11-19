@@ -41,6 +41,7 @@ A simplified example has the following structure:
 
 <p align="center">
   <img src="../../img/json_scheme.png" width="800"/>
+                     
 </p>
 
 ## Alignment Units
